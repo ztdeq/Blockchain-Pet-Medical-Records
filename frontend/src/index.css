@@ -1,0 +1,281 @@
+/* IMPORT FONT KEREN (Poppins) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+  /* Palet Warna Medis Modern */
+  --bg-color: #f0f2f5;
+  --primary: #2563eb; /* Biru Dokter */
+  --primary-hover: #1d4ed8;
+  --success: #10b981; /* Hijau Sukses */
+  --danger: #ef4444; /* Merah Alert */
+  --dark: #1e293b;
+  --light: #ffffff;
+  --shadow: 0 10px 40px -10px rgba(0,0,0,0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e0f2fe 0%, #f0fdf4 100%);
+  color: var(--dark);
+  min-height: 100vh;
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; 
+  align-items: center;
+
+  padding-top: 60px;   
+  padding-bottom: 60px;
+}
+
+  .container {
+  max-width: 1000px; /* Lebih lebar biar lega */
+  margin: 0 auto;
+}
+
+/* HEADER & TITLE */
+h1 {
+  font-size: 2.5rem; /* Judul GEDE */
+  font-weight: 800;
+  color: #0f172a;
+  text-align: center;
+  margin-bottom: 40px;
+  letter-spacing: -1px;
+}
+
+h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: var(--dark);
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 10px;
+}
+
+/* BADGE DOKTER */
+.doctor-badge {
+  background: var(--light);
+  padding: 15px 25px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1.2rem;
+  box-shadow: var(--shadow);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--primary);
+  border: 1px solid #bfdbfe;
+}
+
+/* KARTU KACA (GLASS CARD) */
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 24px; /* Sudut lebih tumpul */
+  padding: 40px; /* Padding dalem lebih lega */
+  box-shadow: var(--shadow);
+  border: 1px solid #ffffff;
+  margin-bottom: 40px;
+}
+
+/* FORM GRID */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px; /* Jarak antar kolom lebih jauh */
+  margin-bottom: 25px;
+}
+
+.three-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.full-width {
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+/* INPUT & LABEL */
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 16px; /* Input lebih tinggi (enak diklik) */
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1.1rem; /* Tulisan input lebih besar */
+  font-family: inherit;
+  transition: all 0.3s ease;
+  background: #f8fafc;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  background: var(--light);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* TOMBOL-TOMBOL (BUTTONS) */
+button {
+  cursor: pointer;
+  font-family: inherit;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.btn-save { /* Tombol Login Dokter */
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.btn-search { /* Tombol Login Pasien / Cari */
+  background: #0ea5e9;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.btn-submit { /* Tombol Simpan Data (Paling Gede) */
+  background: linear-gradient(135deg, #111827 0%, #374151 100%);
+  color: white;
+  width: 100%;
+  padding: 20px; /* Lebih tebal */
+  border: none;
+  border-radius: 16px;
+  font-size: 1.2rem; /* Font tombol gede */
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-top: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.btn-submit:hover {
+  background: linear-gradient(135deg, #000000 0%, #1f2937 100%);
+  transform: translateY(-2px);
+}
+
+/* HASIL RIWAYAT */
+.history-card {
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f1f5f9;
+  transition: transform 0.2s;
+}
+
+.history-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.history-card h4 {
+  font-size: 1.2rem;
+  color: #334155;
+}
+
+/* --- TAMBAHAN KHUSUS LOGIN --- */
+
+.login-grid {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-top: 40px;
+  flex-wrap: wrap;
+  align-items: stretch; 
+}
+
+.login-card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 24px;
+  width: 320px; /* Lebarin dikit lagi */
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 3px solid transparent;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 400px; /* Paksa tinggi minimal */
+
+  animation: popUp 0.6s cubic-bezier(0.16, 1, 0.3, 1); /* Efek membal dikit */
+  animation-fill-mode: backwards; /* Biar gak kedip */
+}
+
+.login-card:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.login-card:hover {
+  transform: translateY(-10px); /* Naik ke atas dikit */
+  border-color: #2563eb; /* Border jadi biru */
+  box-shadow: 0 25px 50px rgba(37, 99, 235, 0.2); /* Bayangan makin tebel */
+}
+
+.login-icon {
+  font-size: 5rem; /* Icon digedein */
+  margin-bottom: 20px;
+  display: block;
+}
+
+.login-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.login-desc {
+  color: #64748b;
+  font-size: 0.9rem;
+  margin-bottom: 25px;
+  display: block;
+}
+
+@keyframes popUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95); /* Mulai dari agak bawah & kecil */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1); /* Posisi normal */
+  }
+}

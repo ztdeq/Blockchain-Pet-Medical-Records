@@ -1,0 +1,41 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\MyBook Z Series\\Documents\\Tugas Kuls\\SEM 7\\Blockchain\\contracts\\PetMedicalRecord.sol": {
+      "lastModificationDate": 1765115509696,
+      "contentHash": "700e74569a78a44e22f0ac5fe3da29a3",
+      "sourceName": "contracts/PetMedicalRecord.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.24"
+      ],
+      "artifacts": [
+        "PetMedicalRecord"
+      ]
+    }
+  }
+}

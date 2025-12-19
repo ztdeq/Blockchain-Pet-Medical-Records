@@ -1,0 +1,7 @@
+0xFdf7801368c0EED4811358739Cbdea2dC01e77d0
+
+  "0x3a09a75d839f026a9778b80f7146c9bf41cc9f72": "Dr. Charlie Putra Chang",
+  "0x0757506cabef7a996707f5ff898686c336665793": "Dr. Mufid Akhtar",
+  "0xe400f8300666f53b1c5745b38047bf382b896fa0": "Dr. Agnesya Jesikavna"
+
+  "0x6b043cbff0d33be700fe1a172cd88523e413ac7e": "Admin Klinik"
